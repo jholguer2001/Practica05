@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Doodlz</string>
+    <string name="color">Color</string>
+    <string name="width">Grosor</string>
+    <string name="clear">Borrar</string>
+    <string name="save">Guardar</string>
+    <string name="print">Imprimir</string>
+    <string name="red">Rojo:</string>
+    <string name="green">Verde:</string>
+    <string name="blue">Azul:</string>
+    <string name="select_color">Seleccionar Color</string>
+    <string name="cancel">Cancelar</string>
+    <string name="line_width">Grosor de línea:</string>
+    <string name="brush_width">Grosor del Pincel</string>
+</resources>
